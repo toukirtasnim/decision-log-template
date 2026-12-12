@@ -1,0 +1,8 @@
+id,date,decision,decided_by,status,reason,options_considered,source,superseded_by,review_by
+DEC-001,2026-08-10,Use the new payment provider,,accepted,,,,,
+DEC-001,2026-08-12,Use the new payment provider,Finance lead,accepted,Lower transaction fees,,,,
+DEC-002,10/09/2026,Drop the legacy report,Product owner,superseded,Usage fell below ten users a month,Keep and maintain it,Usage dashboard,,
+DEC-003,2026-09-20,Keep the legacy report,Product owner,accepted,Two key accounts still export it monthly,,,DEC-002,
+DEC-004,2026-10-01,Rebuild the onboarding flow,Design lead,done,Completion rate is 41 percent,,,,
+DEC-005,2026-06-15,Switch the analytics tool,Data lead,proposed,Current tool cannot export raw events,,,,
+DEC-006,2026-07-01,Cap support response time at four hours,Support lead,accepted,Enterprise contracts require it,Two-hour cap; eight-hour cap,Contract terms,,2026-10-01

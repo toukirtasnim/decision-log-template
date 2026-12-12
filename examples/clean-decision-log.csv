@@ -1,0 +1,7 @@
+id,date,decision,decided_by,status,reason,options_considered,source,superseded_by,review_by
+DEC-001,2026-09-14,Launch the customer portal without single sign-on,Head of Product,superseded,SSO vendor contract was not signed and the launch date was committed to partners,Delay launch by six weeks; build a temporary password login,Steering meeting notes 2026-09-14,DEC-004,
+DEC-002,2026-10-02,Freeze scope two weeks before each release,Delivery lead,accepted,Late scope changes caused the last two releases to slip,Freeze one week before; no freeze with a change board,Retrospective notes 2026-10-02,,2027-04-02
+DEC-003,2026-11-18,Move weekly status reporting to a one-page written update,Project manager,accepted,The status meeting repeated the written report and took an hour,Keep the meeting; daily stand-up instead,Team survey results 2026-11-15,,2027-02-18
+DEC-004,2026-11-25,Add single sign-on before onboarding enterprise customers,Head of Product,accepted,Two enterprise prospects require SSO in their security review,Keep password login; SAML only without OIDC,Security review checklist,,2027-05-25
+DEC-005,2026-12-08,Trial a four-day release cycle for the mobile app,Engineering manager,proposed,Smaller releases would cut rollback size,Stay weekly; release on demand,,,2027-01-15
+DEC-006,2026-11-30,Outsource customer support for the launch month,Operations lead,rejected,Quotes exceeded the launch budget and training time was too short,In-house overtime rota,Supplier quotes summary,,
